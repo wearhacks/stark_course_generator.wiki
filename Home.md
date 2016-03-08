@@ -91,7 +91,7 @@ your titles make sense. In the future we might employ better checking ourselves 
 If you have a course under ./Blink then you can do this:
 
 <pre>
-$ stark (add | remove) "Blink/1 - Introduction To Arduino Programming/"
+$ stark add "Blink/1 - Introduction To Arduino Programming/"
 </pre>
 
 Note that you should only be able to create cards in a chapter.
