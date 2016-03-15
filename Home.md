@@ -72,13 +72,12 @@ if you look at the Blinky files.
 
 #### Chapters
 
-To create chapters, you simply do inside a course's directory:
+To create chapters, you simply need to make a subdirectory inside a course's directory:
 ```shell
-$ mkdir "1 - Introduction To Arduino Programming"
+$ mkdir "Blink/1 - Introduction To Arduino Programming"
 ```
 
-So the notion of a Chapter is simply a subdirectory under the directory where you bootstrapped the course. Other than that, there is 
-nothing special about chapters
+So the notion of a Chapter is simply a subdirectory under the directory where you bootstrapped the course. Other than that, there is nothing special about chapters.
 
 ##### Restrictions
 * The name of the chapter directories has to follow that format (number, whitespace, dash, whitespace, then the title) otherwise your course won't pass validation.
